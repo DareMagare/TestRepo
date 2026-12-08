@@ -1,6 +1,16 @@
-# TestRepo & more
-I have tested this line
+# Product Inventory Management System
 
-Added a change...
-And another one....
-8/12: new one
+A 3-tier NextJS web application for product inventory management with create, maintain, and search capabilities.
+
+## Architecture
+- Frontend: NextJS application
+- Backend: Node.js API service
+- Database: MongoDB
+
+## Deployment
+All components are containerized with Docker and orchestrated using docker-compose.
+
+## Project Structure
+- `/frontend` - NextJS frontend application
+- `/backend` - Node.js API service
+- `/docker` - Docker configurations
